@@ -104,3 +104,12 @@ bias seems more prominent (more present) the lower the Correct Answer Rate.  I
 am curious why this is, and is probably another topic for future exploration.
 One thought is that perhaps when the LLM does not "know" the correct answer it
 falls back to a token/letter bias.
+
+See the comparison below:
+
+
+### Global Facts
+![GlobalFacts](sample_results/global_facts_test_bias.png)
+
+### Medical Genetics
+![MedicalGenetics](sample_results/medical_genetics_test_bias.png)
